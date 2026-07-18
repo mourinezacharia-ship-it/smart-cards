@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎴 SmartCard TZ — Mfumo wa Kusimamia Kadi za Matukio
 
 Mfumo kamili wa kutengeneza na kusimamia kadi za matukio mbalimbali kama Graduation, Harusi, Siku za Kuzaliwa, Anniversary, Baby Shower na mengine.
@@ -118,3 +119,6 @@ smart-cards/
 - Ongeza zaidi ya templates
 - Ongeza malipo ya mkondoni (M-Pesa)
 - Ongeza uwezo wa kupakia picha za kibinafsi
+=======
+# smart-cards
+>>>>>>> 65bab644eaa6e0d11e0f2b81fc81a90f29873f87
